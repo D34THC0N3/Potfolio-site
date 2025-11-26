@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D34THC0N3 | Full-Stack & Game Dev</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- GSAP & Lenis (Smooth Scroll) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    
+    <!-- Three.js Library for 3D Elements -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- CSS Link (Verified Path: css/css.css) -->
+    <link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+
+    <!-- 1. Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- 2. Preloader -->
+    <div class="preloader">
+        <div class="loader-text mono-font">INITIALIZING SYSTEM... <span id="counter">0</span>%</div>
+        <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+
+    <!-- 3. Scroll Progress -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo magnetic-btn">D34TH<span class="glitch-text">C0N3</span></div>
+        <div class="mobile-toggle">
+            <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about" class="magnetic-btn scramble-text">About</a></li>
+            <li><a href="#stack" class="magnetic-btn scramble-text">Stack</a></li>
+            <li><a href="#learning" class="magnetic-btn scramble-text">Godot Lab</a></li>
+            <li><a href="#contact" class="btn-nav magnetic-btn">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="smooth-wrapper">
+        <div class="smooth-content">
+
+            <!-- HERO SECTION -->
+            <section class="hero" id="home">
+                <div class="hero-bg-wrapper">
+                    <!-- Three.js Canvas for 3D element -->
+                    <canvas id="threejs-bg"></canvas>
+                    <!-- Background Image (Verified Path: image.jpeg) -->
+                    <img src="image.jpeg" alt="Hero Background" class="hero-bg-img">
+                    <div class="overlay"></div>
+                </div>
+
+                <div class="hero-content">
+                    <p class="anim-hero mono-tag">:: SYSTEM ONLINE ::</p>
+                    <h1 class="anim-hero glitch-header" data-text="FULL-STACK">FULL-STACK</h1>
+                    <h1 class="anim-hero glitch-header" data-text="DEVELOPER">DEVELOPER</h1>
+                    <p class="anim-hero hero-sub">Delphi // Node.js // Godot Engine</p>
+                    
+                    <div class="scroll-indicator">
+                        <div class="mouse"><div class="wheel"></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Infinite Marquee -->
+            <div class="marquee-container">
+                <div class="marquee-content mono-font">
+                    /// FULL STACK DEVELOPMENT /// GAME LOGIC ARCHITECTURE /// NODE.JS BACKEND /// GODOT ENGINE EXPERIMENTS /// CLEAN CODE ///
+                    /// FULL STACK DEVELOPMENT /// GAME LOGIC ARCHITECTURE /// NODE.JS BACKEND /// GODOT ENGINE EXPERIMENTS /// CLEAN CODE ///
+                </div>
+            </div>
+
+            <!-- ABOUT SECTION -->
+            <section id="about" class="section-padding">
+                <div class="container grid-2">
+                    <div class="about-img-wrapper floaty tilt-card">
+                        <!-- Developer Image (Verified Path: image.jpeg) -->
+                        <img src="image.jpeg" alt="D34THC0N3 Profile" class="profile-img">
+                        <div class="tech-box">
+                            <span class="scramble-text">EXP: 5 YEARS</span>
+                            <span class="scramble-text">LVL: MID/SENIOR</span>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <div class="section-tag mono-font">01 / ID_CARD</div>
+                        <h2 class="reveal-text">Resourceful.<br><span class="text-accent">Adaptable.</span></h2>
+                        <p class="reveal-text">
+                            I’m <strong>D34THC0N3</strong>, a developer who builds stable, practical solutions across frontend and backend. 
+                            Currently bridging the gap between <span class="highlight">Web Architecture</span> and <span class="highlight">Game Logic</span>.
+                        </p>
+                        <br>
+                        <ul class="stats-list mono-font">
+                            <li class="reveal-text">> 5+ Years Programming Experience</li>
+                            <li class="reveal-text">> 3 Years Full-Stack Commercial</li>
+                            <li class="reveal-text">> Specializing in Delphi & Node.js</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TECH STACK (Spotlight Cards) -->
+            <section id="stack" class="section-padding">
+                <div class="container">
+                    <div class="section-tag mono-font">02 / ARSENAL</div>
+                    <h2>Tech & Tools</h2>
+                    <div class="tech-grid" id="tech-grid">
+                        <!-- Card 1 -->
+                        <div class="tech-card spotlight-card">
+                            <div class="spotlight-bg"></div>
+                            <h3 class="mono-font">CORE</h3>
+                            <div class="tags">
+                                <span>Delphi</span>
+                                <span>Node.js</span>
+                                <span>JavaScript</span>
+                                <span>HTML/CSS</span>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="tech-card spotlight-card">
+                            <div class="spotlight-bg"></div>
+                            <h3 class="mono-font">GAME DEV</h3>
+                            <div class="tags">
+                                <span class="accent-tag">Godot 4.x</span>
+                                <span>GDScript</span>
+                                <span>Python</span>
+                                <span>Blender</span>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="tech-card spotlight-card">
+                            <div class="spotlight-bg"></div>
+                            <h3 class="mono-font">TOOLS</h3>
+                            <div class="tags">
+                                <span>GSAP</span>
+                                <span>Git</span>
+                                <span>SQL</span>
+                                <span>Linux</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LEARNING / INTERACTIVE GODOT SECTION -->
+            <section id="learning" class="section-padding">
+                <div class="container">
+                    <div class="section-tag mono-font">03 / GODOT LAB</div>
+                    <h2>Gameplay Logic <span class="text-accent">Simulation</span></h2>
+                    
+                    <div class="game-console-wrapper tilt-card">
+                        <div class="game-screen" id="game-screen">
+                            <div class="player-sprite" id="player"></div>
+                            <div class="debug-overlay">
+                                <p class="typing-effect">> ERROR: MOVEMENT_SCRIPT_MISSING</p>
+                                <p class="typing-effect delay-1">> SYSTEM HALTED...</p>
+                            </div>
+                            <button id="patch-btn" class="btn-game magnetic-btn">INJECT CODE</button>
+                        </div>
+                        
+                        <div class="code-editor">
+                            <div class="editor-header">
+                                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                                <span class="filename">Player.gd</span>
+                            </div>
+                            <pre><code class="language-gdscript" id="code-display">
+extends CharacterBody2D
+
+const SPEED = 300.0
+
+func _physics_process(delta):
+    # ERROR: Velocity logic missing
+    # System Halted...
+                            </code></pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT / FOOTER -->
+            <section id="contact" class="section-padding footer-section">
+                <div class="container center-text">
+                    <div class="section-tag mono-font">04 / CONNECT</div>
+                    <h2 class="giant-text magnetic-btn">LET'S BUILD<br>THE FUTURE</h2>
+                    
+                    <div class="social-links">
+                        <!-- Link 'rel' attribute includes 'noopener noreferrer' for security -->
+                        <a href="https://www.instagram.com/biblical_mo_lester?igsh=bjFtanVucm5sbThs" target="_blank" rel="noopener noreferrer" class="social-icon magnetic-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <!-- Link 'rel' attribute includes 'noopener noreferrer' for security -->
+                        <a href="https://youtube.com/@good-time-vibes3838?si=9rKIQ5EwpZSbGgRO" target="_blank" rel="noopener noreferrer" class="social-icon magnetic-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                        </a>
+                        <!-- Link 'rel' attribute includes 'noopener noreferrer' for security -->
+                        <a href="https://github.com/D34THC0N3" target="_blank" rel="noopener noreferrer" class="social-icon magnetic-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 11.98 6.44 7.32a3.37 3.37 0 0 0-.94 2.61V22"></path></svg>
+                        </a>
+                        <!-- Link 'rel' attribute includes 'noopener noreferrer' for security -->
+                        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="social-icon magnetic-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        </a>
+                    </div>
+                    
+                    <p class="copyright mono-font">© 2025 D34THC0N3 DEV.</p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- JS Link (Verified Path: js/js.js) -->
+    <script src="js/js.js"></script>
+</body>
+</html>
